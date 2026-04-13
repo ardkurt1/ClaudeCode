@@ -13,6 +13,8 @@ Static web projects — plain HTML, CSS, and JavaScript. No build step, no packa
 
 ## Git workflow
 
-- Commit after each completed feature or fix with a concise imperative subject line
-- Push to `origin/main` after committing
+Commit and push frequently throughout work — after every meaningful unit of progress (new feature, bug fix, file added, significant edit). Never leave a session without committing and pushing the current state. This ensures work is never lost and any change can be reverted.
+
+- Use a concise imperative subject line (e.g. `Add score reset button to Tic Tac Toe`)
+- Push to `origin/main` immediately after each commit
 - Use `gh` CLI (authenticated as `ardkurt1`) for any GitHub operations
